@@ -1,6 +1,6 @@
 # Blood Work Analyzer
 
-A simple project I built while learning Generative AI and LangChain.
+A simple project built while learning Generative AI and LangChain, by [Aaryan Mehta](https://github.com/AaryanM3hta) and [Manisha Sarkar](https://github.com/manishask23).
 
 The application takes blood work information and uses Google's Gemini model to generate an explanation of the report in a way that's easier to understand.
 
